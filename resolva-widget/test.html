@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Widget Test Page</title>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 80px auto; padding: 0 24px; color: #333; }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    p { color: #666; line-height: 1.6; }
+    .note { background: #f0f4ff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 14px 18px; margin-top: 24px; font-size: 14px; color: #4338ca; }
+  </style>
+</head>
+<body>
+  <h1>Acme Corporation</h1>
+  <p>Welcome to our homepage. Need help? Click the chat button in the bottom-right corner.</p>
+  <p>This is a test page for the Resolva chat widget. The widget is loaded via the script tag below —
+     replace <code>YOUR_WIDGET_KEY</code> with the key from your Settings page.</p>
+
+  <div class="note">
+    <strong>Testing locally:</strong> Make sure your backend is running on <code>http://localhost:8000</code>
+    and open this file by serving it (e.g. <code>npx serve .</code>) rather than directly as a file:// URL,
+    so CORS works correctly.
+  </div>
+
+  <!-- Resolva Widget — replace YOUR_WIDGET_KEY -->
+  <script
+    src="./resolva-widget.js"
+    data-widget-key="wk_jyZ8ARbOWAYqh_a03Md9AcHMd7lIId4xiC1-dJsLJuY"
+    data-api-url="http://localhost:8000">
+  </script>
+</body>
+</html>
